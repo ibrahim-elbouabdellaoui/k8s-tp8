@@ -2,7 +2,7 @@ api:
   replicas: 1
   image:
     repository: ghcr.io/ibrahim-elbouabdellaoui/ensah-api
-    tag: "1.0"
+    tag: "b2993a5b92396d49646bea362ace2d1bad5e17fc"
   resources:
     requests:
       cpu: 50m
@@ -10,7 +10,6 @@ api:
     limits:
       cpu: 200m
       memory: 128Mi
-
 frontend:
   replicas: 1
   image:
@@ -23,6 +22,5 @@ frontend:
     limits:
       cpu: 200m
       memory: 128Mi
-
 postgres:
   storage: 1Gi
